@@ -40,6 +40,7 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 
 | PR | What it does |
 |---|---|
+| [jenkinsci/resources-ai-chatbot-plugin#550](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/550) | Stops the Jenkins AI chatbot from saving LLM failure messages into chat history as real replies, so one provider error doesn't poison every later prompt |
 | [pipecat-ai/pipecat#6024](https://github.com/pipecat-ai/pipecat/pull/6024) | Keeps the OpenAI Realtime receive loop alive and reports connections that died |
 | [kornia/kornia#5361](https://github.com/kornia/kornia/pull/5361) | Fixes `isinstance` checks in augmentation containers so they compile on torch 2.5.1 (merged) |
 | [strands-agents/harness-sdk#5163](https://github.com/strands-agents/harness-sdk/pull/5163) | Adds a `drop_reasoning` option to BedrockModel so agents that switch models stop replaying reasoning blocks the new model rejects |
