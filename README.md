@@ -1,7 +1,10 @@
 ## Hey, I'm Abhilash
 
-I build AI agents, the evals that prove they work, and the backend that keeps them running. Every project I ship has a held-out benchmark, ablations and a per-query cost behind it.
-Right now I'm turning my enterprise search work into **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, an open-source company brain you can self-host.
+AI engineer. I build agents, the evals that show whether they actually work, and the backends they run on.
+
+Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a company brain you host yourself. It reads your team's Slack, email, tickets and docs and answers with citations. Before that I built [CookCode](https://github.com/abhilashHQ/CookCode), a coding agent harness from scratch where every run can be replayed byte for byte, and [Macky](https://heymacky.vercel.app), a voice assistant that lives in the Mac notch.
+
+20, CS student in Hyderabad, looking for internships in applied AI and backend.
 
 [**abhilash24.me**](https://abhilash24.me) · [Blog](https://abhilash24.me/blog) · [LinkedIn](https://www.linkedin.com/in/abhilashreddymanda) · [abhilashreddy2429@gmail.com](mailto:abhilashreddy2429@gmail.com)
 
@@ -25,20 +28,21 @@ It grew out of a retrieval pipeline I built against [EnterpriseRAG-Bench](https:
 
 | Project | What it is |
 |---|---|
-| [**CookCode**](https://github.com/abhilashHQ/CookCode) | A coding agent harness I built from scratch around a replayable event log. Every request the model saw can be rebuilt byte for byte, and runs can be resumed, forked and replayed. 0.80 on a Terminal-Bench 2.0 slice vs 0.76 for Terminus 2, 1,120 tests, 54 written design decisions. |
+| [**CookCode**](https://github.com/abhilashHQ/CookCode) | A coding agent harness I built from scratch around a replayable event log. Every request the model saw can be rebuilt byte for byte, and runs can be resumed, forked and replayed. 0.80 on a Terminal-Bench 2.0 slice, 1,120 tests, 54 written design decisions. |
 | [**Macky**](https://github.com/abhilashHQ/Macky) | A voice assistant in the Mac notch. Hold a key, say what you want, and it acts across Slack, Gmail, Spotify and your calendar, handing long jobs to background agents. Swift + GPT Realtime + MCP. ([site](https://heymacky.vercel.app), [demo](https://youtu.be/SIRyFt7ISx0)) |
 | [**minimi memory harness**](https://github.com/abhilashHQ/minimi-context) | Memory layer that keeps one current version of a fact across WhatsApp, email and calendar. 22/24 correct vs 14/24, reading a quarter of the tokens. |
 | [**DeepRead**](https://github.com/abhilashHQ/DeepRead) | Drop in an ML paper, get a plan for implementing it. The Q&A agent checks its own citations and rewrites answers that don't hold up. ([live](https://deep-read-seven.vercel.app)) |
 | [**M-RAG**](https://github.com/abhilashHQ/Multimodal-Rag) | RAG over hardware datasheets that reads the figures and tables too. 61.5% on those questions, where text-only got none. |
 | [**geo-measure-api**](https://github.com/abhilashHQ/geo-measure-api) | Upload a Shapefile or KML and get accurate per-feature area and length. FastAPI, GDAL, pyproj. |
-| [**Anon-chat**](https://github.com/abhilashHQ/Anon-chat) | Anonymous chat on stateless Node.js WebSockets, handles 1,000+ concurrent connections. |
+| [**Anon-chat**](https://github.com/abhilashHQ/Anon-chat) | Anonymous room-based chat on a stateless Node.js WebSocket backend. |
 
 ### Open source
 
 | PR | What it does |
 |---|---|
 | [pipecat-ai/pipecat#6024](https://github.com/pipecat-ai/pipecat/pull/6024) | Keeps the OpenAI Realtime receive loop alive and reports connections that died |
-| [kornia/kornia#5361](https://github.com/kornia/kornia/pull/5361) | Fixes `isinstance` checks in augmentation containers so they compile on torch 2.5.1 |
+| [kornia/kornia#5361](https://github.com/kornia/kornia/pull/5361) | Fixes `isinstance` checks in augmentation containers so they compile on torch 2.5.1 (merged) |
+| [strands-agents/harness-sdk#5163](https://github.com/strands-agents/harness-sdk/pull/5163) | Adds a `drop_reasoning` option to BedrockModel so agents that switch models stop replaying reasoning blocks the new model rejects |
 
 **Usually writing:** Python · TypeScript · Swift, plus FastAPI, Postgres, Redis, Qdrant, Docker and AWS.
 
@@ -68,4 +72,4 @@ Winner, [TCS AI Hackathon](https://drive.google.com/file/d/10CNecnstq9_I7sGFySNo
 
 ---
 
-Open to full-time remote roles in applied AI and backend engineering. If you're building agents, search or eval infra, [email me](mailto:abhilashreddy2429@gmail.com).
+Open to internships in applied AI and backend engineering, remote or on-site. If you're building agents, search or eval infra, [email me](mailto:abhilashreddy2429@gmail.com).
