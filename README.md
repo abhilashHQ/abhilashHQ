@@ -15,7 +15,7 @@ It grew out of a retrieval pipeline I built against [EnterpriseRAG-Bench](https:
 
 **67.9 vs 47.7 for BM25 on a held-out split I ran once (+20.1, 95% CI +15.7 to +24.5) · Recall@10 82.2 · $0.0028 per question**
 
-<a href="https://abhilashhq.github.io/OrgBrain/"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/brand/after/document-1440.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
+<a href="https://abhilashhq.github.io/OrgBrain/"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/media/landing.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
 
 [Repo](https://github.com/abhilashHQ/OrgBrain) · [Site](https://abhilashhq.github.io/OrgBrain/) · [Search quality](https://github.com/abhilashHQ/OrgBrain#search-quality)
 
