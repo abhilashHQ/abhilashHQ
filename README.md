@@ -14,9 +14,9 @@ Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a
 
 Plug in your company's docs and Slack, bring any AI subscription or API key, and get a teammate that answers from company knowledge with citations, says so when the answer isn't there, and remembers what the team tells it. It runs as a web app, a Slack bot and an MCP server.
 
-It grew out of a retrieval pipeline I built against [EnterpriseRAG-Bench](https://huggingface.co/datasets/onyx-dot-app/EnterpriseRAG-Bench): 512K documents across Slack, email, tickets and docs.
+Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vectors and a Qwen3 reranker), an agent that reads the docs before it answers, a Postgres outbox with a Redis Streams worker so nothing saved gets lost before it's indexed, and a semantic cache for repeat questions. The whole stack comes up with one `docker compose up`.
 
-**67.9 vs 47.7 for BM25 on a held-out split I ran once (+20.1, 95% CI +15.7 to +24.5) · Recall@10 82.2 · $0.0028 per question**
+**81.8 on [EnterpriseRAG-Bench](https://huggingface.co/datasets/onyx-dot-app/EnterpriseRAG-Bench) dev · 512K docs, 1.5M chunks · 172 tests in CI**
 
 <a href="https://abhilashhq.github.io/OrgBrain/"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/media/landing.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
 
