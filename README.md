@@ -1,7 +1,7 @@
 ## Hey, I'm Abhilash
 
 I build AI agents, the evals that prove they work, and the backend that keeps them running. Every project I ship has a held-out benchmark, ablations and a per-query cost behind it.
-Right now I'm turning my enterprise search work into **[OrgBrain](https://github.com/abhilashHQ/enterprise-search-rag)**, an open-source company brain you can self-host.
+Right now I'm turning my enterprise search work into **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, an open-source company brain you can self-host.
 
 [**abhilash24.me**](https://abhilash24.me) · [Blog](https://abhilash24.me/blog) · [LinkedIn](https://www.linkedin.com/in/abhilashreddymanda) · [abhilashreddy2429@gmail.com](mailto:abhilashreddy2429@gmail.com)
 
@@ -15,9 +15,9 @@ It grew out of a retrieval pipeline I built against [EnterpriseRAG-Bench](https:
 
 **67.9 vs 47.7 for BM25 on a held-out split I ran once (+20.1, 95% CI +15.7 to +24.5) · Recall@10 82.2 · $0.0028 per question**
 
-<a href="https://github.com/abhilashHQ/enterprise-search-rag"><img src="https://raw.githubusercontent.com/abhilashHQ/enterprise-search-rag/main/web/docs/video/qst_0421.gif" alt="Enterprise Search answering a question with cited sources and a reranked evidence panel" width="720"></a>
+<a href="https://abhilashhq.github.io/OrgBrain/"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/brand/after/document-1440.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
 
-[Repo](https://github.com/abhilashHQ/enterprise-search-rag) · [Results and ablations](https://github.com/abhilashHQ/enterprise-search-rag#results)
+[Repo](https://github.com/abhilashHQ/OrgBrain) · [Site](https://abhilashhq.github.io/OrgBrain/) · [Search quality](https://github.com/abhilashHQ/OrgBrain#search-quality)
 
 ---
 
