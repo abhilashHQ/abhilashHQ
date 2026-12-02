@@ -6,7 +6,7 @@ Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a
 
 20, CS student in Hyderabad, looking for internships in applied AI and backend.
 
-[**abhilash24.me**](https://abhilash24.me) · [Blog](https://abhilash24.me/blog) · [LinkedIn](https://www.linkedin.com/in/abhilashreddymanda) · [abhilashreddy2429@gmail.com](mailto:abhilashreddy2429@gmail.com)
+[**abhilash24.me**](https://abhilash24.me) · [LinkedIn](https://www.linkedin.com/in/abhilashreddymanda) · [abhilashreddy2429@gmail.com](mailto:abhilashreddy2429@gmail.com)
 
 ---
 
