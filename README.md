@@ -55,8 +55,8 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Oversight Arena: Training an LLM to Catch the AI Failures That Look Like Successes](https://abhilash24.me/blog/blog-post)
-- [You Stopped Thinking, Robert. You&#39;re a Prompster Now](https://abhilash24.me/blog/you-stopped-thinking-robert)
+- [Oversight Arena: Training an LLM to Catch the AI Failures That Look Like Successes](https://abhilash24.me/writing/oversight-arena)
+- [You Stopped Thinking, Robert. You&#39;re a Prompster Now](https://abhilash24.me/writing/you-stopped-thinking-robert)
 <!-- BLOG-POST-LIST:END -->
 
 More at [abhilash24.me/blog](https://abhilash24.me/blog)
