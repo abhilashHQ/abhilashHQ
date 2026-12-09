@@ -62,19 +62,6 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 
 More at [abhilash24.me/blog](https://abhilash24.me/blog)
 
----
 
-### Hackathon builds
-
-| Project | What it is |
-|---|---|
-| [**Oversight Arena**](https://github.com/abhilashHQ/overSight_Arena) | RL environment where one model supervises five coding agents and learns to catch failures that look like successes. Trained Qwen2.5-3B with GRPO. ([writeup](https://abhilash24.me/blog/blog-post)) |
-| [**GitMergeEnv**](https://github.com/abhilashHQ/GitMergeEnv) | RL environment that trains agents to resolve git merge conflicts with whole-file consistency. |
-| [**AfterCare**](https://github.com/abhilashHQ/afterCare) | Photograph an Indian hospital discharge summary, get a picture-and-voice medicine schedule in your language. AWS Lambda, Textract, Bedrock. ([live](https://main.d2nozesb14q5me.amplifyapp.com)) |
-| [**Intelli-Credit**](https://github.com/abhilashHQ/Intelli-Credit) | Corporate credit appraisal engine for Indian lending workflows. |
-
-Winner, [TCS AI Hackathon](https://drive.google.com/file/d/10CNecnstq9_I7sGFySNo0rsbjeyZCStA/view) (Jul 2026) · Grand Finalist, [Meta x PyTorch x OpenEnv](https://drive.google.com/file/d/1WuTUidWNzSoFeN349NXxyhVj-Tt4AKbd/view) (May 2026, top 0.1% of 52,000+) · Finalist, [IIT Hyderabad Innovation Hackathon](https://drive.google.com/file/d/12bqjwjR-m-M1cy7cO535n9wDSOPxa5L8/view) (Mar 2026)
-
----
 
 Open to internships in applied AI and backend engineering, remote or on-site. If you're building agents, search or eval infra, [email me](mailto:abhilashreddy2429@gmail.com).
