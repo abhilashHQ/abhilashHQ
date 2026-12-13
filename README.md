@@ -41,6 +41,7 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 <!-- OSS-PR-LIST:START -->
 | PR | What it does | Status |
 |---|---|---|
+| [jenkinsci/user-guide-ai-chatbot-plugin#163](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/163) | Move Python to 3.14 and hold Renovate below 3.15 | open |
 | [jenkinsci/user-guide-ai-chatbot-plugin#156](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/156) | Fix ALLOW_ORIGINS quoting in backend/.env.example | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#143](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/143) | fix: roll back agent memory on edit, retry and chat delete | open |
 | [cBioPortal/cbioportal-mcp#252](https://github.com/cBioPortal/cbioportal-mcp/pull/252) | Tell agents how TERT promoter calls are stored and which cohorts have them | open |
