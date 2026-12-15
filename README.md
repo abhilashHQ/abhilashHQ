@@ -2,7 +2,7 @@
 
 AI engineer. I build agents, the evals that show whether they actually work, and the backends they run on.
 
-Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a company brain you host yourself. It reads your team's Slack, email, tickets and docs and answers with citations. Before that I built [CookCode](https://github.com/abhilashHQ/CookCode), a coding agent harness from scratch where every run can be replayed byte for byte, and [Macky](https://heymacky.vercel.app), a voice assistant that lives in the Mac notch.
+Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a company brain you host yourself. It reads your team's Slack, email, tickets and docs and answers with citations. I'm also building **[Pullo](https://github.com/abhilashHQ/pullo)**, a cloud coding agent that takes a chat request and opens a PR, on a fleet that survives crashes and Spot interruptions. Before that I built [CookCode](https://github.com/abhilashHQ/CookCode), a coding agent harness from scratch where every run can be replayed byte for byte, and [Macky](https://heymacky.vercel.app), a voice assistant that lives in the Mac notch.
 
 20, CS student in Hyderabad, looking for internships in applied AI and backend.
 
@@ -14,13 +14,13 @@ Right now I'm building **[OrgBrain](https://github.com/abhilashHQ/OrgBrain)**, a
 
 Plug in your company's docs and Slack, bring any AI subscription or API key, and get a teammate that answers from company knowledge with citations, says so when the answer isn't there, and remembers what the team tells it. It runs as a web app, a Slack bot and an MCP server.
 
-Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vectors and a Qwen3 reranker), an agent that reads the docs before it answers, a Postgres outbox with a Redis Streams worker so nothing saved gets lost before it's indexed, and a semantic cache for repeat questions. The whole stack comes up with one `docker compose up`.
+Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vectors and a Qwen3 reranker), an agent that reads the docs before it answers, a Postgres outbox with a Redis Streams worker so nothing saved gets lost before it's indexed, a Go sync service that pulls Slack, Gmail, Drive and GitHub on leased workers, and a semantic cache for repeat questions. The whole stack comes up with one `docker compose up`.
 
-**81.8 on [EnterpriseRAG-Bench](https://huggingface.co/datasets/onyx-dot-app/EnterpriseRAG-Bench) dev · 512K docs, 1.5M chunks · 172 tests in CI**
+**81.8 on [EnterpriseRAG-Bench](https://huggingface.co/datasets/onyx-dot-app/EnterpriseRAG-Bench) dev · 512K docs, 1.5M chunks · 280+ tests across Python and Go**
 
-<a href="https://abhilashhq.github.io/OrgBrain/"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/media/landing.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
+<a href="https://orgbrain-site.vercel.app"><img src="https://raw.githubusercontent.com/abhilashHQ/OrgBrain/main/docs/media/landing.png" alt="OrgBrain answering a question, with a cited confluence runbook open next to the answer" width="720"></a>
 
-[Repo](https://github.com/abhilashHQ/OrgBrain) · [Site](https://abhilashhq.github.io/OrgBrain/) · [Search quality](https://github.com/abhilashHQ/OrgBrain#search-quality)
+[Repo](https://github.com/abhilashHQ/OrgBrain) · [Site](https://orgbrain-site.vercel.app) · [Search quality](https://github.com/abhilashHQ/OrgBrain#search-quality)
 
 ---
 
@@ -28,7 +28,8 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 
 | Project | What it is |
 |---|---|
-| [**CookCode**](https://github.com/abhilashHQ/CookCode) | A coding agent harness I built from scratch around a replayable event log. Every request the model saw can be rebuilt byte for byte, and runs can be resumed, forked and replayed. 0.80 on a Terminal-Bench 2.0 slice, 1,120 tests, 54 written design decisions. |
+| [**Pullo**](https://github.com/abhilashHQ/pullo) | A cloud coding agent: ask in chat, it works in a gVisor sandbox and opens a PR. Every model and tool step is journaled in Postgres, so 12/12 turns finished through 33 worker kills. Runs on an autoscaled AWS Spot fleet (140/140 turns survived a real Spot interruption) with a Postgres fair-share scheduler across tenants. ([site](https://pullo-agent.vercel.app)) |
+| [**CookCode**](https://github.com/abhilashHQ/CookCode) | A coding agent harness I built from scratch around a replayable event log. Every request the model saw can be rebuilt byte for byte, and runs can be resumed, forked and replayed. 0.80 on a Terminal-Bench 2.0 slice, 1,120 tests, 55 written design decisions. ([site](https://cookcode-gamma.vercel.app)) |
 | [**Macky**](https://github.com/abhilashHQ/Macky) | A voice assistant in the Mac notch. Hold a key, say what you want, and it acts across Slack, Gmail, Spotify and your calendar, handing long jobs to background agents. Swift + GPT Realtime + MCP. ([site](https://heymacky.vercel.app), [demo](https://youtu.be/SIRyFt7ISx0)) |
 | [**minimi memory harness**](https://github.com/abhilashHQ/minimi-context) | Memory layer that keeps one current version of a fact across WhatsApp, email and calendar. 22/24 correct vs 14/24, reading a quarter of the tokens. |
 | [**DeepRead**](https://github.com/abhilashHQ/DeepRead) | Drop in an ML paper, get a plan for implementing it. The Q&A agent checks its own citations and rewrites answers that don't hold up. ([live](https://deep-read-seven.vercel.app)) |
@@ -52,7 +53,7 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 | [kornia/kornia#5361](https://github.com/kornia/kornia/pull/5361) | Fixes `isinstance` checks in augmentation containers so they compile on torch 2.5.1 | merged |
 <!-- OSS-PR-LIST:END -->
 
-**Usually writing:** Python · TypeScript · Swift, plus FastAPI, Postgres, Redis, Qdrant, Docker and AWS.
+**Usually writing:** Python · TypeScript · Go · Swift, plus FastAPI, Postgres, Redis, Qdrant, Docker and AWS.
 
 ---
 
