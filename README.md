@@ -48,7 +48,6 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 | [jenkinsci/user-guide-ai-chatbot-plugin#163](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/163) | Downgrade Python to 3.14 and hold Renovate below 3.15 | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#156](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/156) | Fix ALLOW_ORIGINS quoting in backend/.env.example | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#143](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/143) | fix: roll back agent memory on edit, retry and chat delete | open |
-| [cBioPortal/cbioportal-mcp#252](https://github.com/cBioPortal/cbioportal-mcp/pull/252) | Tell agents how TERT promoter calls are stored and which cohorts have them | open |
 | [jenkinsci/resources-ai-chatbot-plugin#550](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/550) | Stops the Jenkins AI chatbot from saving LLM failure messages into chat history as real replies, so one provider error doesn't poison every later prompt | merged |
 | [strands-agents/harness-sdk#5163](https://github.com/strands-agents/harness-sdk/pull/5163) | Adds a `drop_reasoning` option to BedrockModel so agents that switch models stop replaying reasoning blocks the new model rejects | open |
 | [pipecat-ai/pipecat#6024](https://github.com/pipecat-ai/pipecat/pull/6024) | Keeps the OpenAI Realtime receive loop alive and reports connections that died | open |
