@@ -42,9 +42,10 @@ Under the hood it's hybrid search in Qdrant over 512K documents (BM25, dense vec
 <!-- OSS-PR-LIST:START -->
 | PR | What it does | Status |
 |---|---|---|
+| [jenkinsci/resources-ai-chatbot-plugin#657](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/657) | fix: shut down the llama stream worker when the app stops | open |
 | [openvinotoolkit/model_server#4959](https://github.com/openvinotoolkit/model_server/pull/4959) | Support instructions in Responses API | open |
 | [jenkinsci/user-guide-ai-chatbot-plugin#180](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/180) | Send failed tests to the agent in the build context | open |
-| [jenkinsci/resources-ai-chatbot-plugin#576](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/576) | fix: run local llama streaming off the event loop and keep the lock for the whole stream | open |
+| [jenkinsci/resources-ai-chatbot-plugin#576](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/576) | fix: run local llama streaming off the event loop and keep the lock for the whole stream | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#163](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/163) | Downgrade Python to 3.14 and hold Renovate below 3.15 | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#156](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/156) | Fix ALLOW_ORIGINS quoting in backend/.env.example | merged |
 | [jenkinsci/user-guide-ai-chatbot-plugin#143](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/pull/143) | fix: roll back agent memory on edit, retry and chat delete | open |
